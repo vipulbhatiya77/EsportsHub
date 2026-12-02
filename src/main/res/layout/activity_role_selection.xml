@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dark_bg"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <!-- App Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="EsportsHub"
+        android:textColor="@color/orange"
+        android:textSize="36sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="@string/tagline"
+        android:textColor="@color/text_grey"
+        android:textSize="14sp" />
+
+    <!-- Section Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="48dp"
+        android:text="Choose Your Role"
+        android:textColor="@color/white"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:layout_marginBottom="36dp"
+        android:text="Select how you want to use the platform"
+        android:textColor="@color/text_grey"
+        android:textSize="13sp" />
+
+    <!-- Button 1: Player -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRolePlayer"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/dark_card"
+        android:text="🎮   I\'m a PLAYER\nJoin &amp; Play Tournaments"
+        android:textAllCaps="false"
+        android:textColor="@color/white"
+        android:textSize="15sp" />
+
+    <!-- Button 2: Organizer -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRoleOrganizer"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:layout_marginBottom="16dp"
+        android:backgroundTint="@color/dark_card"
+        android:text="🎪   I\'m an ORGANIZER\nHost &amp; Manage Tournaments"
+        android:textAllCaps="false"
+        android:textColor="@color/orange"
+        android:textSize="15sp" />
+
+    <!-- Button 3: Admin -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnRoleAdmin"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:backgroundTint="@color/dark_card_2"
+        android:text="🛡️   Admin Login"
+        android:textAllCaps="false"
+        android:textColor="@color/text_grey"
+        android:textSize="14sp" />
+
+</LinearLayout>

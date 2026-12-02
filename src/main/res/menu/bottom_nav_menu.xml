@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:icon="@android:drawable/ic_menu_today"
+        android:title="Home" />
+
+    <item
+        android:id="@+id/nav_tournaments"
+        android:icon="@android:drawable/ic_menu_compass"
+        android:title="Compete" />
+
+    <item
+        android:id="@+id/nav_my_matches"
+        android:icon="@android:drawable/ic_menu_my_calendar"
+        android:title="My Matches" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:icon="@android:drawable/ic_menu_myplaces"
+        android:title="Profile" />
+
+</menu>

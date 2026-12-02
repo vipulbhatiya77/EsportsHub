@@ -1,0 +1,33 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.EsportsHub" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Brand Mapping -->
+        <item name="colorPrimary">@color/acid_lime</item>
+        <item name="colorSecondary">@color/surface_2</item>
+
+        <!-- Backgrounds -->
+        <item name="android:colorBackground">@color/canvas_bg</item>
+        <item name="colorSurface">@color/surface_1</item>
+
+        <!-- Text -->
+        <item name="android:textColorPrimary">@color/text_primary</item>
+        <item name="android:textColorSecondary">@color/text_muted</item>
+
+        <!-- Status Bar -->
+        <item name="android:statusBarColor">@color/canvas_bg</item>
+        <item name="android:navigationBarColor">@color/canvas_bg</item>
+
+        <!-- Global Component Overrides -->
+        <item name="materialCardViewStyle">@style/Widget.EsportsHub.Card</item>
+    </style>
+
+    <style name="Theme.EsportsHub" parent="Base.Theme.EsportsHub" />
+
+    <!-- ENFORCING THE MONOLITHIC PRECISION CARD LOOK -->
+    <style name="Widget.EsportsHub.Card" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/surface_1</item>
+        <item name="cardElevation">@dimen/no_elevation</item> <!-- No Shadows! -->
+        <item name="cardCornerRadius">@dimen/radius_soft</item> <!-- 4px Soft Corners -->
+        <item name="strokeWidth">@dimen/hairline</item>
+        <item name="strokeColor">@color/border_dormant</item>
+    </style>
+</resources>

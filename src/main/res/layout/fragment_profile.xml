@@ -1,0 +1,228 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/canvas_bg"
+    android:fillViewport="true"
+    tools:ignore="HardcodedText,TextContrastCheck">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="@dimen/space_lg">
+
+        <!-- User Header Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardBackgroundColor="@color/surface_1">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="@dimen/space_lg">
+
+                <TextView
+                    android:id="@+id/tvProfileName"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="Loading Data..."
+                    android:textColor="@color/text_primary"
+                    android:textSize="20sp" />
+
+                <TextView
+                    android:id="@+id/tvProfileEmail"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_xs"
+                    android:fontFamily="monospace"
+                    android:text="loading@telemetry.net"
+                    android:textColor="@color/text_muted"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvRoleBadge"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/space_md"
+                    android:background="@drawable/bg_tactical_card"
+                    android:fontFamily="monospace"
+                    android:paddingHorizontal="14dp"
+                    android:paddingVertical="4dp"
+                    android:text="OPERATOR"
+                    android:textColor="@color/acid_lime"
+                    android:textSize="11sp"
+                    android:letterSpacing="0.08" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- STEP 1: Select Games -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xl"
+            android:layout_marginBottom="@dimen/space_sm"
+            android:fontFamily="sans-serif-medium"
+            android:text="COMBAT PREFERENCES"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp" />
+
+        <!-- Checkboxes -->
+        <CheckBox
+            android:id="@+id/cbBgmi"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/acid_lime"
+            android:fontFamily="monospace"
+            android:text="PUBG / BGMI"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp" />
+
+        <CheckBox
+            android:id="@+id/cbValorant"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/acid_lime"
+            android:fontFamily="monospace"
+            android:text="VALORANT"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp" />
+
+        <CheckBox
+            android:id="@+id/cbFreeFire"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:buttonTint="@color/acid_lime"
+            android:fontFamily="monospace"
+            android:text="FREE FIRE MAX"
+            android:textColor="@color/text_primary"
+            android:textSize="13sp" />
+
+        <!-- Game ID Fields Header -->
+        <TextView
+            android:id="@+id/tvIdsHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="@dimen/space_xl"
+            android:layout_marginBottom="@dimen/space_md"
+            android:fontFamily="sans-serif-medium"
+            android:text="TELEMETRY IDENTIFIERS"
+            android:textColor="@color/text_primary"
+            android:textSize="16sp"
+            android:visibility="gone" />
+
+        <!-- BGMI ID -->
+        <LinearLayout
+            android:id="@+id/layoutBgmiId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etBgmiId"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="@dimen/space_md"
+                android:background="@drawable/bg_tactical_card"
+                android:fontFamily="monospace"
+                android:hint="BGMI CHARACTER ID"
+                android:inputType="number"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Valorant ID -->
+        <LinearLayout
+            android:id="@+id/layoutValoId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etValoId"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="@dimen/space_md"
+                android:background="@drawable/bg_tactical_card"
+                android:fontFamily="monospace"
+                android:hint="RIOT ID (Name#TAG)"
+                android:inputType="text"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Free Fire ID -->
+        <LinearLayout
+            android:id="@+id/layoutFfId"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:visibility="gone">
+
+            <EditText
+                android:id="@+id/etFfUid"
+                android:layout_width="match_parent"
+                android:layout_height="48dp"
+                android:layout_marginBottom="@dimen/space_lg"
+                android:background="@drawable/bg_tactical_card"
+                android:fontFamily="monospace"
+                android:hint="FREE FIRE UID"
+                android:inputType="number"
+                android:paddingHorizontal="14dp"
+                android:textColor="@color/text_primary"
+                android:textColorHint="@color/text_muted"
+                android:textSize="13sp" />
+        </LinearLayout>
+
+        <!-- Progress -->
+        <ProgressBar
+            android:id="@+id/profileProgressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:indeterminateTint="@color/acid_lime"
+            android:visibility="gone" />
+
+        <!-- Buttons -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSaveGameIds"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:layout_marginTop="@dimen/space_sm"
+            android:layout_marginBottom="@dimen/space_md"
+            android:backgroundTint="@color/acid_lime"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.08"
+            android:text="UPDATE TELEMETRY"
+            android:textColor="@color/text_inverse"
+            android:textSize="12sp"
+            app:cornerRadius="@dimen/radius_soft" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnProfileLogout"
+            android:layout_width="match_parent"
+            android:layout_height="48dp"
+            android:backgroundTint="@android:color/transparent"
+            android:fontFamily="monospace"
+            android:letterSpacing="0.08"
+            android:text="TERMINATE SESSION"
+            android:textColor="@color/destructive_text"
+            android:textSize="12sp"
+            app:cornerRadius="@dimen/radius_soft"
+            app:strokeColor="@color/destructive_border"
+            app:strokeWidth="@dimen/hairline" />
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">EsportsHub</string>
+    <string name="tagline">Your Game. Your Arena. 🎮</string>
+
+    <!-- Roles -->
+    <string name="role_player">I\'m a PLAYER</string>
+    <string name="role_organizer">I\'m an ORGANIZER</string>
+    <string name="role_admin">Admin Login</string>
+
+    <!-- Auth -->
+    <string name="login">LOGIN</string>
+    <string name="signup">SIGN UP</string>
+</resources>

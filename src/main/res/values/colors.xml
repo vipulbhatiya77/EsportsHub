@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base Surfaces (Deep Ink & Matte Obsidian) -->
+    <color name="canvas_bg">#090A0C</color>
+    <color name="surface_1">#111216</color>
+    <color name="surface_2">#181920</color>
+    <color name="surface_3">#22242D</color>
+    <color name="input_bg">#0E0F13</color>
+
+    <!-- Structural Hairlines (Translucent Borders) -->
+    <color name="border_dormant">#14E8ECF2</color> <!-- 8% opacity white -->
+    <color name="border_active">#29E8ECF2</color>  <!-- 16% opacity white -->
+
+    <!-- Primary Accent (Acid-Lime) -->
+    <color name="acid_lime">#D4E79E</color>
+    <color name="acid_lime_hover">#E2F952</color>
+    <color name="acid_lime_alpha10">#1AD4E79E</color> <!-- 10% opacity for pills -->
+
+    <!-- Secondary & Tertiary Accents -->
+    <color name="amber_accent">#D97706</color>
+    <color name="destructive_text">#F87171</color>
+    <color name="destructive_border">#4DEF4444</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#E8ECF2</color> <!-- Platinum White -->
+    <color name="text_muted">#7E8494</color>   <!-- Tactical Grey -->
+    <color name="text_inverse">#090A0C</color> <!-- Dark for Acid Lime buttons -->
+
+    <!-- ======================================================== -->
+    <!-- COLOR ALIASES FOR COMPATIBILITY WITH ALL LAYOUT FILES    -->
+    <!-- ======================================================== -->
+    <color name="orange">@color/acid_lime</color>
+    <color name="orange_dark">@color/acid_lime</color>
+    <color name="orange_light">@color/acid_lime</color>
+    <color name="dark_bg">@color/canvas_bg</color>
+    <color name="dark_card">@color/surface_1</color>
+    <color name="dark_card_2">@color/surface_2</color>
+    <color name="dark_divider">@color/border_dormant</color>
+    <color name="text_grey">@color/text_muted</color>
+    <color name="text_grey_dark">@color/text_muted</color>
+    <color name="white">@color/text_primary</color>
+    <color name="red">@color/destructive_text</color>
+    <color name="green">#00E676</color>
+    <color name="blue">#2979FF</color>
+</resources>
